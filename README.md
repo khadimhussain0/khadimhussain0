@@ -1,8 +1,8 @@
 <div align="center">
 
-# Machine Learning Engineer
+# AI Engineer & Consultant
 
-**Freelance ML Engineer** | **GenAI & LLM Specialist** | **Computer Vision Expert**
+**Freelance AI Engineer & Consultant** | **GenAI & LLM Specialist** | **Computer Vision Expert**
 
 📍 Munich, Germany | Available for Remote & Contract Work
 
@@ -19,7 +19,7 @@
 
 ### About Me
 
-Machine Learning Engineer with 4+ years of experience building **production-grade AI systems** for enterprises. I specialize in **Large Language Models (LLMs)**, **Generative AI**, **Computer Vision**, and **Deep Learning** — taking projects from research to deployment.
+AI engineer and consultant with 4+ years of experience building **production-grade AI systems** for enterprises. I specialize in **Large Language Models (LLMs)**, **Generative AI**, **Computer Vision**, and **Deep Learning** — taking projects from research to deployment.
 
 - 🔭 **Currently:** ML Engineer at **elunic AG** — developing Industry 4.0 AI solutions with 99.999% accuracy
 - 🎓 **Education:** MS in Computer Science (in progress) | BS in Information Technology
@@ -116,7 +116,7 @@ Edge AI • Mobile Deployment • AI-Augmented Development • Production AI
 
 ### Let's Work Together
 
-Looking for a **Machine Learning Engineer** to build your next AI product? I'm available for:
+Looking for an **AI engineer and consultant** to build your next AI product? I'm available for:
 
 - Freelance projects (Upwork)
 - Contract work
